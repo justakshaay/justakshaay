@@ -48,7 +48,7 @@
       </p>
       <!-- PROFILE_STATS:START -->
       <p>
-        <strong>11</strong> public repos<br />
+        <strong>12</strong> public repos<br />
         <strong>123</strong> contributions<br />
         <strong>4</strong> followers
       </p>
