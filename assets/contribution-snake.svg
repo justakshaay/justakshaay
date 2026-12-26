@@ -72,7 +72,7 @@
   <text x="28" y="58"
         font-family="'JetBrains Mono','Fira Code','Courier New',monospace"
         font-size="15" font-weight="700" fill="#f8fafc"
-        letter-spacing="0.3">124 contributions, one continuous run</text>
+        letter-spacing="0.3">109 contributions, one continuous run</text>
 
   <!-- LIVE label (shifted 8px left of dot) -->
   <text x="888" y="36"
@@ -337,7 +337,7 @@
     <rect x="612.2" y="130.5" width="11" height="11" rx="2.5" fill="#2dd4bf" opacity="0.78"/>
     <rect x="612.2" y="145.0" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.78"/>
     <rect x="612.2" y="159.5" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.78"/>
-    <rect x="612.2" y="174.0" width="11" height="11" rx="2.5" fill="#5eead4" opacity="0.78"/>
+    <rect x="612.2" y="174.0" width="11" height="11" rx="2.5" fill="#2dd4bf" opacity="0.78"/>
     <rect x="612.2" y="188.5" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.78"/>
     <rect x="612.2" y="203.0" width="11" height="11" rx="2.5" fill="#14b8a6" opacity="0.78"/>
     <rect x="626.8" y="116.0" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.79"/>
@@ -347,7 +347,7 @@
     <rect x="626.8" y="174.0" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.79"/>
     <rect x="626.8" y="188.5" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.79"/>
     <rect x="626.8" y="203.0" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.79"/>
-    <rect x="641.2" y="116.0" width="11" height="11" rx="2.5" fill="#14b8a6" opacity="0.81"/>
+    <rect x="641.2" y="116.0" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.81"/>
     <rect x="641.2" y="130.5" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.81"/>
     <rect x="641.2" y="145.0" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.81"/>
     <rect x="641.2" y="159.5" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.81"/>
@@ -382,7 +382,7 @@
     <rect x="699.2" y="174.0" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.86"/>
     <rect x="699.2" y="188.5" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.86"/>
     <rect x="699.2" y="203.0" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.86"/>
-    <rect x="713.8" y="116.0" width="11" height="11" rx="2.5" fill="#5eead4" opacity="0.88"/>
+    <rect x="713.8" y="116.0" width="11" height="11" rx="2.5" fill="#2dd4bf" opacity="0.88"/>
     <rect x="713.8" y="130.5" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.88"/>
     <rect x="713.8" y="145.0" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.88"/>
     <rect x="713.8" y="159.5" width="11" height="11" rx="2.5" fill="#5eead4" opacity="0.88"/>
@@ -391,14 +391,14 @@
     <rect x="713.8" y="203.0" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.88"/>
     <rect x="728.2" y="116.0" width="11" height="11" rx="2.5" fill="#5eead4" opacity="0.89"/>
     <rect x="728.2" y="130.5" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.89"/>
-    <rect x="728.2" y="145.0" width="11" height="11" rx="2.5" fill="#2dd4bf" opacity="0.89"/>
-    <rect x="728.2" y="159.5" width="11" height="11" rx="2.5" fill="#14b8a6" opacity="0.89"/>
+    <rect x="728.2" y="145.0" width="11" height="11" rx="2.5" fill="#14b8a6" opacity="0.89"/>
+    <rect x="728.2" y="159.5" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.89"/>
     <rect x="728.2" y="174.0" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.89"/>
     <rect x="728.2" y="188.5" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.89"/>
     <rect x="728.2" y="203.0" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.89"/>
     <rect x="742.8" y="116.0" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.90"/>
     <rect x="742.8" y="130.5" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.90"/>
-    <rect x="742.8" y="145.0" width="11" height="11" rx="2.5" fill="#14b8a6" opacity="0.90"/>
+    <rect x="742.8" y="145.0" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.90"/>
     <rect x="742.8" y="159.5" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.90"/>
     <rect x="742.8" y="174.0" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.90"/>
     <rect x="742.8" y="188.5" width="11" height="11" rx="2.5" fill="#11282c" opacity="0.90"/>
