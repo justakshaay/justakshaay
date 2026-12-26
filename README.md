@@ -50,7 +50,7 @@
       <p>
         <strong>12</strong> public repos<br />
         <strong>124</strong> contributions<br />
-        <strong>4</strong> followers
+        <strong>5</strong> followers
       </p>
       <!-- PROFILE_STATS:END -->
       <p>
